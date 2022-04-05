@@ -2,15 +2,18 @@
 
 ## Functional Requirements
 1. The system shall use an authentication mechanism for all interactions with the system.
-1. Users shall be able to create an account 1. with their Google account.
+1. Users shall be able to create an account with their Google account.
 1. Users shall be able to create an account with their Facebook account.
 1. Users shall be able to create an account with their personal information (first name, last name, age) and username, email and password.
-1. When a user creates an account, then the system shall check whether a given username and email are in use.
+1. When a user creates an account, the system shall check whether a given username and email are in use.
+1. When a user creates an account successfully, the system shall send a successful account creation email to the user. 
 1. If the given username is in use, then the system shall display an error message “The provided username is currently in use, please choose a different username” to the user.
 1. If the given email is in use, then the system shall display an error message “The provided email is currently in use, please choose a different email” to the user.
 1. Users shall be able to log in to the system by using their username and password.
+1. Users shall be able to log in to the system with their Google account.
+1. Users shall be able to log in to the system with their Facebook account.
 1. Users shall be able to reset her/his password.
-1. When a user request to reset her/his password, the system shall send a link to the user's email.
+1. When a user request to reset her/his password, the system shall send "reset password" link to the user's email.
 1. While a user is in the password reset page, the system shall enable the user to change her/his password.
 1. Users shall be able to follow a topic tag that they are interested in after first login.
 1. When a user followed a topic tag, the system shall recommend other topics that can be related to the chosen topic.
@@ -92,3 +95,23 @@ Requirements: 24
 <img width="643" alt="Screenshot 2022-04-06 at 00 49 10" src="https://user-images.githubusercontent.com/13809967/161855402-c99504cc-8ad3-45d1-9c7b-db9ea2e8cf5e.png">
 
 Requirements: 43, 44
+
+# Software Design Artifacts
+
+<img width="823" alt="Screenshot 2022-04-06 at 01 33 58" src="https://user-images.githubusercontent.com/13809967/161861972-ec00ab4d-0e09-4ed5-8268-1b38abf8f624.png">
+
+(Login to the system activity diagram)
+
+Requirements: 9, 10
+
+<img width="792" alt="Screenshot 2022-04-06 at 01 38 15" src="https://user-images.githubusercontent.com/13809967/161862460-b75571bd-cc4e-49f1-ab54-77a8120d0b73.png">
+
+(Reset password activity diagram)
+
+Requirements: 12, 13, 14
+
+<img width="709" alt="Screenshot 2022-04-06 at 01 40 39" src="https://user-images.githubusercontent.com/13809967/161862693-ef385ba7-765f-461a-b294-6c9eadc688e7.png">
+
+(Login to the system sequence diagram)
+
+Requirements: 9, 10
