@@ -49,6 +49,8 @@
 
 ## Use Case Diagram
 
+<img width="502" alt="Screenshot 2022-04-06 at 01 26 24" src="https://user-images.githubusercontent.com/13809967/161861089-3266087f-7ff5-4649-a5e3-913fb6b4b709.png">
+
 # Mockups
 
 <img width="643" alt="Screenshot 2022-04-06 at 00 28 30" src="https://user-images.githubusercontent.com/13809967/161852750-7daac613-222a-404d-a6cf-434eebf41f7e.png">
