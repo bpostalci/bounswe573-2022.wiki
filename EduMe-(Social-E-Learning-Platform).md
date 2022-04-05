@@ -29,7 +29,7 @@
 1. While a user is in the detail page of an enrolled course, the system shall enable the user to choose a section.
 1. While a user is in the section of an enrolled course, the system shall enable the user to watch the video of that section.
 1. While a user is in the section of an enrolled course, the system shall display information about that section.
-1. While a user is in the detail page of an enrolled course, the system shall display forum of the course.
+1. While a user is in the detail page of an enrolled course, the system shall enable a user to view forum of the course.
 1. While a user is in the forum page of an enrolled course, the system shall display questions that are asked by other users of the course.
 1. While a user is in the forum page of an enrolled course, the system shall enable the user to view thread of a chosen question.
 1. While a user is in the forum page of an enrolled course, the system shall enable the user to ask a new question.
@@ -53,4 +53,40 @@
 
 <img width="643" alt="Screenshot 2022-04-06 at 00 28 30" src="https://user-images.githubusercontent.com/13809967/161852750-7daac613-222a-404d-a6cf-434eebf41f7e.png">
 
-Requirements: 12 
+Requirements: 12
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 36 11" src="https://user-images.githubusercontent.com/13809967/161853729-df6a7780-5ebc-4361-8e26-11e9a3fef4c4.png">
+
+Requirements: 13, 15
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 37 35" src="https://user-images.githubusercontent.com/13809967/161853917-d17284ab-73cd-400b-a3ff-1a7419454aef.png">
+
+Requirements: 16, 17, 18, 19, 20, 21, 22, 23
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 39 23" src="https://user-images.githubusercontent.com/13809967/161854125-60af4790-709b-465f-9047-969860479366.png">
+
+Requirements: 25, 26, 29
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 40 05" src="https://user-images.githubusercontent.com/13809967/161854225-17145dd7-8492-4f5d-a63f-94270c5a4f41.png">
+
+Requirements: 27, 28
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 43 10" src="https://user-images.githubusercontent.com/13809967/161854652-603b426b-8eab-41e6-a884-435ad0cb3c84.png">
+
+Requirements: 29, 30, 32
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 46 18" src="https://user-images.githubusercontent.com/13809967/161855051-309f5a0f-2c39-403f-bfa1-70d4c0110edd.png">
+
+Requirements: 31, 33, 34
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 47 31" src="https://user-images.githubusercontent.com/13809967/161855193-adf33c6f-1334-4ff8-bf6a-8530740886e8.png">
+
+Requirements: 35, 36
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 48 51" src="https://user-images.githubusercontent.com/13809967/161855350-43d64a1b-e62b-4d29-938b-6b26e4dc135c.png">
+
+Requirements: 24
+
+<img width="643" alt="Screenshot 2022-04-06 at 00 49 10" src="https://user-images.githubusercontent.com/13809967/161855402-c99504cc-8ad3-45d1-9c7b-db9ea2e8cf5e.png">
+
+Requirements: 43, 44
