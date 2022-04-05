@@ -49,7 +49,7 @@
 
 ## Use Case Diagram
 
-<img width="502" alt="Screenshot 2022-04-06 at 01 26 24" src="https://user-images.githubusercontent.com/13809967/161861089-3266087f-7ff5-4649-a5e3-913fb6b4b709.png">
+<img width="502" alt="Screenshot 2022-04-06 at 01 27 03" src="https://user-images.githubusercontent.com/13809967/161861188-83e74e03-b27a-4d61-a127-8f089b8990d2.png">
 
 # Mockups
 
