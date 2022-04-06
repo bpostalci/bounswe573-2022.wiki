@@ -54,6 +54,13 @@
 
 <img width="502" alt="Screenshot 2022-04-06 at 01 27 03" src="https://user-images.githubusercontent.com/13809967/161861188-83e74e03-b27a-4d61-a127-8f089b8990d2.png">
 
+## Non-Functional Requirements
+
+1. The system should be available 99% of the time.
+1. The system operations shouldn’t take longer than 5 seconds 99% of the time.
+1. The system shall be developed with microservice architecture.
+
+
 # Mockups
 
 <img width="643" alt="Screenshot 2022-04-06 at 00 28 30" src="https://user-images.githubusercontent.com/13809967/161852750-7daac613-222a-404d-a6cf-434eebf41f7e.png">
