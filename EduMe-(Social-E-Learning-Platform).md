@@ -59,6 +59,13 @@
 1. The system should be available 99% of the time.
 1. The system operations shouldn’t take longer than 5 seconds 99% of the time.
 1. The system shall be developed with microservice architecture.
+1. Frontend will be coded using ReactJS.
+1. Backend will be coded using Python Django Framework.
+1. The system will be running on AWS Cloud Services.
+1. Github will be used as a version control system.
+1. Trello and Github will be used as a task manager.
+1. Slack will be used as a main communication tool.
+1. MySQL will be used as a RDBMS.
 
 
 # Mockups
